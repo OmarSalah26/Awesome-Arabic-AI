@@ -159,6 +159,7 @@ Arabic is not just MSA. This section collects resources for specific regional di
 - **[Habibi Dataset](https://huggingface.co/datasets/SWivid/Habibi)**: Critical high-quality audio dataset.
 - **[Common Voice (Arabic)](https://commonvoice.mozilla.org/ar)**: Massive community-driven speech dataset.
 - **[SAFIR Leaderboard](https://huggingface.co/namaa-space)**: Evaluation specifically for Saudi Arabic tasks.
+- **[Quran Data JSON](https://github.com/meibassam/Quran-Data-JSON)** (meibassam · MIT): 109 tafsirs (56 in Arabic) and 87 Quran translations in 62 languages, aligned per ayah as JSON. Ready for RAG, retrieval and fine-tuning on classical Arabic Quran commentary.
 
 ---
 
