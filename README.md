@@ -159,6 +159,7 @@ Arabic is not just MSA. This section collects resources for specific regional di
 - **[Habibi Dataset](https://huggingface.co/datasets/SWivid/Habibi)**: Critical high-quality audio dataset.
 - **[Common Voice (Arabic)](https://commonvoice.mozilla.org/ar)**: Massive community-driven speech dataset.
 - **[SAFIR Leaderboard](https://huggingface.co/namaa-space)**: Evaluation specifically for Saudi Arabic tasks.
+- **[Arabic & Persian RTL LLM Translation Benchmark](https://github.com/swelzh/arabic-rtl-llm-translation-benchmark)** (MIT): Zero-dependency Python benchmark & prompt library evaluating Arabic/Persian RTL, BiDi punctuation, LaTeX math, and code-block preservation across local Ollama and frontier LLMs.
 
 ---
 
