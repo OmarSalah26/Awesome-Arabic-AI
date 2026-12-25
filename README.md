@@ -131,6 +131,7 @@ Specialized tools for Arabic data processing and model deployment.
 - **[YouTube Audio Extractor](https://github.com/Oddadmix/youtube-audio-extractor)**: A comprehensive web application for building Egyptian Arabic ASR datasets. Supports channel monitoring, audio extraction via `pytubefix`, and Google Gemini 2.0 Flash transcription.
 - **[Camel-tools](https://github.com/CAMeL-Lab/camel_tools)**: Essential suite for Arabic NLP (morphology, NER, sentiment).
 - **[PyArabic](https://github.com/linuxscout/pyarabic)**: Library for Arabic text manipulation and normalization.
+- **[nass-mcp](https://github.com/iam-kyuubi/nass-mcp)**: MCP server that gives Claude Desktop, Cursor and other MCP clients Arabic text tools (normalization, MSA/Egyptian/Gulf dialect detection, BM25 folder search, Hijri dates, numbers to words), each benchmarked on public data.
 
 ---
 
@@ -159,6 +160,7 @@ Arabic is not just MSA. This section collects resources for specific regional di
 - **[Habibi Dataset](https://huggingface.co/datasets/SWivid/Habibi)**: Critical high-quality audio dataset.
 - **[Common Voice (Arabic)](https://commonvoice.mozilla.org/ar)**: Massive community-driven speech dataset.
 - **[SAFIR Leaderboard](https://huggingface.co/namaa-space)**: Evaluation specifically for Saudi Arabic tasks.
+- **[khidma-bench](https://github.com/iam-kyuubi/khidma-bench)**: Benchmark for tool-using customer-service agents in Gulf, Egyptian and MSA Arabic, graded by the final database state ([dataset](https://huggingface.co/datasets/Kyuubi02/khidma-bench)).
 
 ---
 
