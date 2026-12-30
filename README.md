@@ -116,6 +116,7 @@ Premium Arabic voice synthesis and AI services.
 - **[Falcon 3 (TII)](https://huggingface.co/tiiuae/falcon-3-7b)**: High-performance multilingual models.
 - **[Allam (KSAA)](https://huggingface.co/KSAA)**: Saudi  model.
 - **[Karnak (AIC)](https://huggingface.co/Applied-Innovation-Center/Karnak)**: 40B depth-extended model built on Qwen3, featuring an Arabic-optimized tokenizer and 20K context window. It is built on top of Qwen3-30B-A3B.
+- **[Rolu-Arabic-9B-v2](https://huggingface.co/Rahimiqbal/Rolu-Arabic-9B-v2)**: Apache-2.0 9B `bf16` LoRA on Qwen3.5-9B trained with online DAPO-KL-GRPO; #1 `<=10B` & #1 regional on MizanBench v2.0 (`75.56%`), `99.98%` native Arabic `<think>`, `100%` RTL prompt-injection defense, and zero external Arabic/English forgetting (`EXAMS` `57.54%`, `ArabicMMLU` `65.00%`, `IFM-GSM8K` `89.00%`).
 
 
 ### Llama-3-Arabic Variants
@@ -159,6 +160,7 @@ Arabic is not just MSA. This section collects resources for specific regional di
 - **[Habibi Dataset](https://huggingface.co/datasets/SWivid/Habibi)**: Critical high-quality audio dataset.
 - **[Common Voice (Arabic)](https://commonvoice.mozilla.org/ar)**: Massive community-driven speech dataset.
 - **[SAFIR Leaderboard](https://huggingface.co/namaa-space)**: Evaluation specifically for Saudi Arabic tasks.
+- **[MizanBench v2.0](https://huggingface.co/spaces/MizanBench/Leaderboard)** ([Dataset](https://huggingface.co/datasets/MizanBench/MizanBench-v2) / [GitHub](https://github.com/abdulrahimiqbal/mizanbench)): 100% deterministic, zero-LLM-judge Pan-GCC & Arabic reasoning benchmark (`360` public items across `18` domains: 6-nation GCC statutory math, 4-dialect Z3 logic, Arabic coding TCW detection, vocalized diacritics/morphology, `Ar-IFEval v2`, `% Arabic CoT` thought-language auditing, and RTL agentic prompt-injection defense; Apache-2.0).
 
 ---
 
