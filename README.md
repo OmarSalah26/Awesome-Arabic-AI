@@ -131,6 +131,7 @@ Specialized tools for Arabic data processing and model deployment.
 - **[YouTube Audio Extractor](https://github.com/Oddadmix/youtube-audio-extractor)**: A comprehensive web application for building Egyptian Arabic ASR datasets. Supports channel monitoring, audio extraction via `pytubefix`, and Google Gemini 2.0 Flash transcription.
 - **[Camel-tools](https://github.com/CAMeL-Lab/camel_tools)**: Essential suite for Arabic NLP (morphology, NER, sentiment).
 - **[PyArabic](https://github.com/linuxscout/pyarabic)**: Library for Arabic text manipulation and normalization.
+- **[FreeKitHub (العربية)](https://freekithub.com/ar/text/batch-translator/)**: Full Arabic RTL suite of 80 free privacy-first browser tools (structured JSON i18n & SRT/VTT batch translator, [PDF compressor](https://freekithub.com/ar/pdf/pdf-compressor/), [image compressor](https://freekithub.com/ar/image/compressor/)) plus a zero-auth remote [MCP server](https://freekithub.com/mcp) (`json_i18n_extract`, `srt_parse`, `placeholder_validate`).
 
 ---
 
